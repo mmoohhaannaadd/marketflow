@@ -1,0 +1,18 @@
+@import "tailwindcss";
+@theme {
+  --color-brand: #1b5fd6;
+  --color-brand-tint: #e8f0fd;
+  --color-page: #f6f7f9;
+  --color-card: #ffffff;
+  --color-line: #e5e8ee;
+  --color-ink: #0f1b2d;
+  --color-ink-soft: #5b6678;
+  --color-ok: #22a55b;
+  --color-warn: #f2b01e;
+  --color-off: #d5dae3;
+}
+
+body {
+  background-color: var(--color-page);
+  color: var(--color-ink);
+}
